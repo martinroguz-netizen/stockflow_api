@@ -1,0 +1,13 @@
+{
+  "name": "stockflow_api",
+  "version": "1.0.0",
+  "description": "Mock implementation of StockFlow API using Node.js built-in modules",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
